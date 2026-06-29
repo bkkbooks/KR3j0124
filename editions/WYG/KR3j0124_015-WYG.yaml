@@ -1,0 +1,18 @@
+canonical_identifier: bkk:krp/KR3j0124/WYG/v1/juan/15
+seq: 15
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 愧郯錄
+  edition:
+    short: WYG
+    label: 【四庫全書・文淵閣】
+  date: '2015-09-12 00:24:33.402844'
+  source:
+    repository: kanripo
+    path: KR3j0124/KR3j0124_015.txt
+hash: sha256:9eb83812983aec3d361a0aa96d2f623e8c9a280dffd1e9699bdc823025b9630b
