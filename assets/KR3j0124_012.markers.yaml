@@ -10,6 +10,7 @@ markers:
   - {type: variant, offset: 4, length: 1, content: 第, WYG: 十一欽定四庫全書愧郯錄卷}
   - {type: page-break, offset: 4, content: '', id: KR3j0124_WYG_012-1a, image: WYG0865/WYG0865-0171a.png}
   - {type: punctuation, offset: 7, content: (, id: KR3j0124_krp_012-bkkpn1}
+  - {type: 'voice:problem', offset: 7, length: 0, id: KR3j0124_bkk_012-bkkvprob1, source: parens, bucket: front, code: unmatched-open, message: unmatched '(' at offset 7}
   - {type: variant, offset: 9, length: 2, content: 相臺, WYG: 宋}
   body:
   - {type: punctuation, offset: 0, content: ), id: KR3j0124_krp_012-bkkpn1}
@@ -18,6 +19,7 @@ markers:
       ', id: KR3j0124_krp_012-bkkkrnewl1}
   - {type: line-break, offset: 0, content: '', id: KR3j0124_SBCK_012-1a02}
   - {type: indent, offset: 0, content: 　　　　　　　, id: KR3j0124_krp_012-bkkind1}
+  - {type: 'voice:problem', offset: 0, length: 0, id: KR3j0124_bkk_012-bkkvprob2, source: parens, bucket: body, code: stray-close, message: unexpected ')' at offset 0 with no matching '('}
   - {type: indent, offset: 1, content: 　, id: KR3j0124_krp_012-bkkind2}
   - {type: indent, offset: 2, content: 　, id: KR3j0124_krp_012-bkkind3}
   - {type: substitution, offset: 2, original: 岳, replacement: 嶽, reason: scribal-variant-collapsed, mapping: {identifier: 'bkk:mapping/variant-fold-v1', hash: 'sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20', entry: vf-20630}}
@@ -1635,4 +1637,4 @@ markers:
 
       ', id: KR3j0124_krp_012-bkkkrnewl317}
   back: []
-hash: sha256:5e12910044d45a73ba49b162228abe56256167447ac969554dc5610bf74a7398
+hash: sha256:34ecb5b8e4cbbcd9aef4064acfa9c9e1ce87e93d4b9f11aac3ea52614d93de7b
